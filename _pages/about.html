@@ -54,7 +54,7 @@ h2{font-size:clamp(2.15rem,4vw,3rem);line-height:1.08;margin-top:.32rem}
 .paper{display:grid;grid-template-columns:115px minmax(0,1fr);gap:15px;border-radius:var(--round);border:1px solid #dbe3eb;padding:14px;background:var(--white);box-shadow:0 2px 4px #132c4306}
 .cover{min-height:106px;display:flex;flex-direction:column;justify-content:space-between;align-self:start;gap:11px;position:relative;overflow:hidden;padding:9px;border:1px solid #cedde9;border-radius:9px;color:#254b6b;background:#e6eff7}
 .cover:after{content:"";position:absolute;right:-19px;bottom:-21px;width:69px;height:69px;border:1px solid currentColor;border-radius:50%;box-shadow:0 0 0 7px #fff8,0 0 0 14px #fff6;opacity:.25;pointer-events:none}
-.cover-agents{color:#28574e;background:#e5f1ed;border-color:#d2e4dd}.cover-multi{color:#505780;background:#edeef8;border-color:#dfe0ef}
+.cover-multi{color:#505780;background:#edeef8;border-color:#dfe0ef}
 .cover span,.cover i{font:650 .58rem/1.2 system-ui,sans-serif;letter-spacing:.055em;z-index:1}.cover b{font:700 1.03rem/1.08 Georgia,serif;z-index:1;overflow-wrap:anywhere}
 .paper-meta{display:flex;align-items:center;gap:9px;flex-wrap:wrap;color:#566b80;font-size:.7rem}
 .venue{display:inline-block;background:#e7eff7;color:#264e6f;padding:2px 7px;border-radius:5px;font-weight:735}.venue.preprint{background:#eff2f5;color:#45586a}
@@ -108,8 +108,8 @@ footer{border-top:1px solid var(--line);padding-block:24px;background:#edf2f7}.f
 
  <div class="focus-wrap">
   <div class="shell focus" aria-label="Research themes">
-   <div><div><b>Efficient Reasoning</b><small>Speculative rollouts and distillation</small></div></div>
-   <div><div><b>LLM Post-training</b><small>Reinforcement learning and skill retrieval</small></div></div>
+   <div><div><b>Efficient Reasoning</b><small>Speculative rollouts and inference efficiency</small></div></div>
+   <div><div><b>LLM Post-training</b><small>Reinforcement learning and distillation</small></div></div>
    <div><div><b>Multimodal AI</b><small>Reasoning, generation and evaluation</small></div></div>
   </div>
  </div>
@@ -118,25 +118,10 @@ footer{border-top:1px solid var(--line);padding-block:24px;background:#edf2f7}.f
   <section id="research" aria-labelledby="research-title">
    <div class="section-heading"><div><p class="eyebrow">Research</p><h2 id="research-title">Publications</h2></div><p class="section-note">Papers and preprints <span>·</span> <em>*</em> Equal contribution</p></div>
    <div class="filters" role="group" aria-label="Filter publications" hidden>
-    <button data-filter="all" aria-pressed="true">All</button><button data-filter="llm" aria-pressed="false">LLM &amp; RL</button><button data-filter="agents" aria-pressed="false">Agents</button><button data-filter="multi" aria-pressed="false">Multimodal</button>
+    <button data-filter="all" aria-pressed="true">All</button><button data-filter="llm" aria-pressed="false">LLM &amp; RL</button><button data-filter="multi" aria-pressed="false">Multimodal</button>
     <output id="paper-count" aria-live="polite">9 papers</output>
    </div>
    <div id="papers" class="paper-list"><article class="paper with-figure" data-topic="llm">
- <figure class="paper-figure"><a href="{{ '/images/paper-figures/distill.webp' | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-size SPEC-Distill figure (new tab)"><img src="{{ '/images/paper-figures/distill.webp' | relative_url }}" width="904" height="1084" loading="lazy" decoding="async" alt="The original diagram contrasts online teacher scoring in OPD with offline teacher-prefix reuse in SPEC-Distill."></a><figcaption>Figure 1 · Full-size image</figcaption></figure>
- <div class="paper-body"><div class="paper-meta"><span class="venue">EMNLP 2026</span><span>RL &amp; Distillation</span></div>
- <h3><a href="https://aclanthology.org/2026.emnlp-main.814/">SPEC-Distill: Towards Efficient Speculative Distillation for Reinforcement Learning with Verifiable Rewards</a></h3><p class="authors"><strong>Bingshuai Liu</strong><sup>*</sup>, Zijun Min<sup>*</sup>, Ante Wang<sup>*</sup>, Jiajun Cao, Haibo Zhang, Liang Yao, Shuman Liu, Anxiang Zeng, Jinsong Su.</p><p class="description">Offline teacher drafts seed student rollouts without online teacher scoring.</p>
- <div class="paper-links"><a class="paper-link" href="https://aclanthology.org/2026.emnlp-main.814/">Paper</a><a class="paper-link" href="https://github.com/XMUDeepLIT/SPEC-Distill">Code</a></div></div></article>
-<article class="paper with-figure" data-topic="agents">
- <figure class="paper-figure"><a href="{{ '/images/paper-figures/jit.webp' | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-size JitSkill figure (new tab)"><img src="{{ '/images/paper-figures/jit.webp' | relative_url }}" width="1417" height="645" loading="lazy" decoding="async" alt="The original JitSkill overview shows explicit and latent state tracking followed by just-in-time skill retrieval."></a><figcaption>Figure 3 · Full-size image</figcaption></figure>
- <div class="paper-body"><div class="paper-meta"><span class="venue preprint">arXiv 2026</span><span>Agent Systems</span></div>
- <h3><a href="https://arxiv.org/abs/2611.01701">Just-in-Time Skill Retrieval via Long-Horizon State Tracking</a></h3><p class="authors">Xin Lin, Ziheng Wang, Zerui Chen, Jiayao Ma, Zhimin Wei, <strong>Bingshuai Liu</strong>, Buchao Zhan, Qinggang Zhang, Jinsong Su.</p><p class="description">Retrieves skills when the evolving state of a long-horizon task calls for them.</p>
- <div class="paper-links"><a class="paper-link" href="https://arxiv.org/abs/2611.01701">Paper</a></div></div></article>
-<article class="paper" data-topic="llm">
- <div class="cover cover-llm" aria-hidden="true"><span>RL OPTIMIZATION</span><b>DHPO</b><i>2026</i></div>
- <div class="paper-body"><div class="paper-meta"><span class="venue">Findings of ACL 2026</span><span>RL Optimization</span></div>
- <h3><a href="https://aclanthology.org/2026.findings-acl.1883/">Orchestrating Tokens and Sequences: Dynamic Hybrid Policy Optimization for RLVR</a></h3><p class="authors">Zijun Min<sup>*</sup>, <strong>Bingshuai Liu</strong><sup>*</sup>, Ante Wang, Long Zhang, Anxiang Zeng, Haibo Zhang, Jinsong Su.</p><p class="description">Combines token- and sequence-level policy ratios in one RLVR objective.</p>
- <div class="paper-links"><a class="paper-link" href="https://aclanthology.org/2026.findings-acl.1883/">Paper</a><a class="paper-link" href="https://arxiv.org/abs/2601.05607">arXiv</a></div></div></article>
-<article class="paper with-figure" data-topic="llm">
  <figure class="paper-figure"><a href="{{ '/images/paper-figures/specrl.webp' | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-size SPEC-RL figure (new tab)"><img src="{{ '/images/paper-figures/specrl.webp' | relative_url }}" width="1417" height="534" loading="lazy" decoding="async" alt="The original diagram compares vanilla RLVR with SPEC-RL, which verifies a cached prefix then generates a new suffix."></a><figcaption>Figure 3 · Full-size image</figcaption></figure>
  <div class="paper-body"><div class="paper-meta"><span class="venue preprint">arXiv 2025</span><span>Rollout Efficiency</span></div>
  <h3><a href="https://arxiv.org/pdf/2509.23232v2">SPEC-RL: Accelerating On-Policy Reinforcement Learning via Speculative Rollouts</a></h3><p class="authors"><strong>Bingshuai Liu</strong><sup>*</sup>, Ante Wang<sup>*</sup>, Zijun Min<sup>*</sup>, Liang Yao, Haibo Zhang, Yang Liu, Xu Han, Peng Li, Anxiang Zeng, Jinsong Su.</p><p class="description">Reuses verified prefixes across training epochs to reduce fresh rollout generation.</p>
@@ -147,6 +132,16 @@ footer{border-top:1px solid var(--line);padding-block:24px;background:#edf2f7}.f
  <li><a href="https://arxiv.org/abs/2609.25463">Rollout Efficiency survey</a> (Huawei and academic collaborators): discusses SPEC-RL as an example of trajectory-based drafting.</li>
 </ul></aside>
 </article>
+<article class="paper with-figure" data-topic="llm">
+ <figure class="paper-figure"><a href="{{ '/images/paper-figures/distill.webp' | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-size SPEC-Distill figure (new tab)"><img src="{{ '/images/paper-figures/distill.webp' | relative_url }}" width="904" height="1084" loading="lazy" decoding="async" alt="The original diagram contrasts online teacher scoring in OPD with offline teacher-prefix reuse in SPEC-Distill."></a><figcaption>Figure 1 · Full-size image</figcaption></figure>
+ <div class="paper-body"><div class="paper-meta"><span class="venue">EMNLP 2026</span><span>RL &amp; Distillation</span></div>
+ <h3><a href="https://aclanthology.org/2026.emnlp-main.814/">SPEC-Distill: Towards Efficient Speculative Distillation for Reinforcement Learning with Verifiable Rewards</a></h3><p class="authors"><strong>Bingshuai Liu</strong><sup>*</sup>, Zijun Min<sup>*</sup>, Ante Wang<sup>*</sup>, Jiajun Cao, Haibo Zhang, Liang Yao, Shuman Liu, Anxiang Zeng, Jinsong Su.</p><p class="description">Offline teacher drafts seed student rollouts without online teacher scoring.</p>
+ <div class="paper-links"><a class="paper-link" href="https://aclanthology.org/2026.emnlp-main.814/">Paper</a><a class="paper-link" href="https://github.com/XMUDeepLIT/SPEC-Distill">Code</a></div></div></article>
+<article class="paper" data-topic="llm">
+ <div class="cover cover-llm" aria-hidden="true"><span>RL OPTIMIZATION</span><b>DHPO</b><i>2026</i></div>
+ <div class="paper-body"><div class="paper-meta"><span class="venue">Findings of ACL 2026</span><span>RL Optimization</span></div>
+ <h3><a href="https://aclanthology.org/2026.findings-acl.1883/">Orchestrating Tokens and Sequences: Dynamic Hybrid Policy Optimization for RLVR</a></h3><p class="authors">Zijun Min<sup>*</sup>, <strong>Bingshuai Liu</strong><sup>*</sup>, Ante Wang, Long Zhang, Anxiang Zeng, Haibo Zhang, Jinsong Su.</p><p class="description">Combines token- and sequence-level policy ratios in one RLVR objective.</p>
+ <div class="paper-links"><a class="paper-link" href="https://aclanthology.org/2026.findings-acl.1883/">Paper</a><a class="paper-link" href="https://arxiv.org/abs/2601.05607">arXiv</a></div></div></article>
 <article class="paper with-figure" data-topic="multi">
  <figure class="paper-figure"><a href="{{ '/images/paper-figures/editeval.webp' | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-size EditEval figure (new tab)"><img src="{{ '/images/paper-figures/editeval.webp' | relative_url }}" width="2018" height="1154" loading="lazy" decoding="async" alt="EditEval diagram showing data collection, taxonomy, and human and model annotation."></a><figcaption>Benchmark overview · Full-size image · <a href="https://cdmc.xmu.edu.cn/info/1002/5024.htm">Source</a></figcaption></figure>
  <div class="paper-body"><div class="paper-meta"><span class="venue">ACM MM 2025 Regular Paper</span><span>Video Evaluation</span></div>
@@ -171,7 +166,12 @@ footer{border-top:1px solid var(--line);padding-block:24px;background:#edf2f7}.f
  <figure class="paper-figure"><a href="{{ '/images/paper-figures/macaw.webp' | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-size Macaw-LLM figure (new tab)"><img src="{{ '/images/paper-figures/macaw.webp' | relative_url }}" width="1376" height="856" loading="lazy" decoding="async" alt="The original Macaw-LLM architecture aligns image, audio, and video encoders with a language model."></a><figcaption>Figure 1 · Full-size image</figcaption></figure>
  <div class="paper-body"><div class="paper-meta"><span class="venue preprint">arXiv 2023</span><span>Multimodal Models</span></div>
  <h3><a href="https://arxiv.org/abs/2306.09093">Macaw-LLM: Multi-Modal Language Modeling with Image, Audio, Video, and Text Integration</a></h3><p class="authors">Lyu, Chenyang, Minghao Wu, Longyue Wang, Xinting Huang, <strong>Bingshuai Liu</strong>, Zefeng Du, Shuming Shi, and Zhaopeng Tu.</p><p class="description">Integrates image, audio, video, and text in a multimodal language model.</p>
- <div class="paper-links"><a class="paper-link" href="https://arxiv.org/abs/2306.09093">Paper</a></div></div></article></div>
+ <div class="paper-links"><a class="paper-link" href="https://arxiv.org/abs/2306.09093">Paper</a></div></div></article>
+<article class="paper with-figure">
+ <figure class="paper-figure"><a href="{{ '/images/paper-figures/jit.webp' | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-size JitSkill figure (new tab)"><img src="{{ '/images/paper-figures/jit.webp' | relative_url }}" width="1417" height="645" loading="lazy" decoding="async" alt="The original JitSkill overview shows explicit and latent state tracking followed by just-in-time skill retrieval."></a><figcaption>Figure 3 · Full-size image</figcaption></figure>
+ <div class="paper-body"><div class="paper-meta"><span class="venue preprint">arXiv 2026</span></div>
+ <h3><a href="https://arxiv.org/abs/2611.01701">Just-in-Time Skill Retrieval via Long-Horizon State Tracking</a></h3><p class="authors">Xin Lin, Ziheng Wang, Zerui Chen, Jiayao Ma, Zhimin Wei, <strong>Bingshuai Liu</strong>, Buchao Zhan, Qinggang Zhang, Jinsong Su.</p><p class="description">Retrieves skills when the evolving state of a long-horizon task calls for them.</p>
+ <div class="paper-links"><a class="paper-link" href="https://arxiv.org/abs/2611.01701">Paper</a></div></div></article></div>
   </section>
   <div class="sidebar-sections">
    <section id="news" aria-labelledby="news-title">
