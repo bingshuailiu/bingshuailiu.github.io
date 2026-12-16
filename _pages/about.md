@@ -23,9 +23,17 @@ I am a third-year master's degree student of Xiamen University, advised by [Dr. 
 
 # Publications & Preprints
 
-<a href="https://arxiv.org/pdf/2601.05607v1" title="SPEC-RL">**Orchestrating Tokens and Sequences: Dynamic Hybrid Policy Optimization for RLVR.**</a> **_arXiv_**
+[**SPEC-Distill: Towards Efficient Speculative Distillation for Reinforcement Learning with Verifiable Rewards.**](https://aclanthology.org/2026.emnlp-main.814/) **_EMNLP 2026_** | [Code](https://github.com/XMUDeepLIT/SPEC-Distill)
 
-Zijun Min*, **Bingshuai Liu***, Ante Wang, Long Zhang, Anxiang Zeng, Haibo Zhang, Jinsong Su.
+**Bingshuai Liu\***, Zijun Min\*, Ante Wang\*, Jiajun Cao, Haibo Zhang, Liang Yao, Shuman Liu, Anxiang Zeng, Jinsong Su.
+
+[**Just-in-Time Skill Retrieval via Long-Horizon State Tracking.**](https://arxiv.org/abs/2611.01701) **_arXiv 2026_**
+
+Xin Lin, Ziheng Wang, Zerui Chen, Jiayao Ma, Zhimin Wei, **Bingshuai Liu**, Buchao Zhan, Qinggang Zhang, Jinsong Su.
+
+[**Orchestrating Tokens and Sequences: Dynamic Hybrid Policy Optimization for RLVR.**](https://aclanthology.org/2026.findings-acl.1883/) **_Findings of ACL 2026_** | [arXiv](https://arxiv.org/abs/2601.05607)
+
+Zijun Min\*, **Bingshuai Liu\***, Ante Wang, Long Zhang, Anxiang Zeng, Haibo Zhang, Jinsong Su.
 
 <a href="https://arxiv.org/pdf/2509.23232v2" title="SPEC-RL">**SPEC-RL: Accelerating On-Policy Reinforcement Learning via Speculative Rollouts.**</a> **_arXiv_**
 
