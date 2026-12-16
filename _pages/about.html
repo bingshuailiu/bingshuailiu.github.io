@@ -1,0 +1,217 @@
+---
+permalink: /
+title: ""
+excerpt: "About me"
+layout: null
+author_profile: false
+redirect_from:
+  - /about/
+  - /about.html
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Bingshuai Liu is a PhD student at Xiamen University working on efficient LLM reasoning, post-training, and multimodal AI.">
+<title>Bingshuai Liu · Research</title>
+<style>:root{color-scheme:light;--paper:#f6f7f9;--white:#fff;--navy:#172b45;--ink:#1c2b3e;--muted:#4b5d72;--blue:#275782;--line:#d9e1e9;--muted-bg:#eaf0f5;--round:16px}
+*{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif} [hidden]{display:none!important}
+h1,h2,h3,p,figure{margin:0} a{color:var(--blue);text-decoration:none} a:hover{text-decoration:underline;text-underline-offset:.22em}
+:focus-visible{outline:3px solid #2776a9;outline-offset:4px} ::selection{background:#d0e3f1;color:var(--navy)}
+.shell{width:min(1136px,100% - 72px);margin-inline:auto} [id]{scroll-margin-top:100px}
+.skip{position:fixed;left:1rem;top:1rem;transform:translateY(-170%);z-index:9;background:#fff;padding:.65rem 1rem;border-radius:.4rem}.skip:focus{transform:none}
+.site-header{position:sticky;top:0;z-index:3;background:#fff;border-bottom:1px solid var(--line)}
+.topbar{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.wordmark{display:inline-flex;align-items:center;gap:12px;color:var(--navy);font-weight:730;font-size:.94rem;white-space:nowrap}.wordmark:hover{text-decoration:none}
+.monogram{font:700 1.04rem Georgia,serif;padding:7px 8px;border:1px solid #b9cbdc;border-radius:7px;color:#2b5679}
+nav{display:flex;gap:26px;align-items:center} nav a{color:#304960;font-size:.92rem;font-weight:620;white-space:nowrap;padding:10px 0}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 256px;gap:90px;align-items:center;padding-block:68px 62px}
+.eyebrow{font-weight:750;letter-spacing:.13em;text-transform:uppercase;color:#3d607c;font-size:.72rem;display:flex;align-items:center;gap:9px}
+.eyebrow span{display:inline-block;width:17px;height:1px;background:#6786a1}
+h1,h2,.hero-strap{font-family:Georgia,"Times New Roman",serif;color:var(--navy);font-weight:500;letter-spacing:-.045em}
+h1{font-size:clamp(3.25rem,7vw,5.8rem);line-height:1.04;margin:14px 0 9px}
+.hero-strap{font-size:clamp(1.45rem,3vw,2.2rem);color:#466884;line-height:1.19;letter-spacing:-.025em}
+.strap-break{display:none}.bio{max-width:630px;margin:22px 0 25px;color:#44576c;line-height:1.7}
+.bio a{border-bottom:1px solid #b4cadd}
+.hero-actions,.paper-links{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.primary,.secondary{display:inline-flex;align-items:center;gap:.5rem;border-radius:8px;padding:10px 14px;font-weight:680;font-size:.87rem}
+.primary{background:var(--navy);color:white;border:1px solid var(--navy)} .primary:hover{background:#24476a;text-decoration:none} .secondary{border:1px solid var(--line);color:var(--blue);background:#fff}
+.portrait{padding:8px;background:#fff;border:1px solid #dce3e9;border-radius:13px;box-shadow:0 9px 23px #263e5512}
+.portrait-inner{height:246px;overflow:hidden;border-radius:8px;background:#e8eef4}
+.portrait img{height:100%;width:100%;object-fit:cover;object-position:50% 38%;display:block}
+figcaption{display:flex;justify-content:space-between;gap:4px;white-space:nowrap;padding:9px 3px 2px;font-size:.56rem;letter-spacing:.075em;font-weight:720;color:#536a82}
+.focus-wrap{background:#e9eff5;border-block:1px solid #d9e2eb}.focus{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding-block:18px}
+.focus>div{display:flex;gap:13px;align-items:center;padding-inline:20px;border-left:1px solid #cedae5}.focus>div:first-child{padding-left:0;border-left:0}.theme-number{color:#3a6489;font-size:.73rem;font-family:ui-monospace,monospace;font-weight:650}
+.focus b,.focus small{display:block}.focus b{font-size:.96rem;color:#243f5a}.focus small{color:#4b6074;font-size:.77rem;margin-top:2px}
+.content{padding-block:52px 70px;display:grid;grid-template-columns:minmax(0,1fr) minmax(235px,292px);gap:42px;align-items:start}
+.section-heading{display:flex;justify-content:space-between;align-items:end;gap:14px;margin-bottom:16px}
+h2{font-size:clamp(2.15rem,4vw,3rem);line-height:1.08;margin-top:.32rem}
+.section-note{font-size:.75rem;color:#51677c;padding-bottom:2px;text-align:right}.section-note span{margin:0 .27rem}
+.filters{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:0 0 16px}.filters button{appearance:none;font:inherit;font-size:.81rem;font-weight:650;cursor:pointer;background:#fff;border:1px solid #d3deea;color:#365571;border-radius:999px;padding:7px 12px;min-height:36px}
+.filters button:hover{background:#e8eff6}.filters button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.filters output{white-space:nowrap;margin-left:auto;color:#54667b;font-size:.78rem}
+.paper-list{display:grid;gap:12px}
+.paper{display:grid;grid-template-columns:115px minmax(0,1fr);gap:15px;border-radius:var(--round);border:1px solid #dbe3eb;padding:14px;background:var(--white);box-shadow:0 2px 4px #132c4306}
+.cover{min-height:106px;display:flex;flex-direction:column;justify-content:space-between;align-self:start;gap:11px;position:relative;overflow:hidden;padding:9px;border:1px solid #cedde9;border-radius:9px;color:#254b6b;background:#e6eff7}
+.cover:after{content:"";position:absolute;right:-19px;bottom:-21px;width:69px;height:69px;border:1px solid currentColor;border-radius:50%;box-shadow:0 0 0 7px #fff8,0 0 0 14px #fff6;opacity:.25;pointer-events:none}
+.cover-agents{color:#28574e;background:#e5f1ed;border-color:#d2e4dd}.cover-multi{color:#505780;background:#edeef8;border-color:#dfe0ef}
+.cover span,.cover i{font:650 .58rem/1.2 system-ui,sans-serif;letter-spacing:.055em;z-index:1}.cover b{font:700 1.03rem/1.08 Georgia,serif;z-index:1;overflow-wrap:anywhere}
+.paper-meta{display:flex;align-items:center;gap:9px;flex-wrap:wrap;color:#566b80;font-size:.7rem}
+.venue{display:inline-block;background:#e7eff7;color:#264e6f;padding:2px 7px;border-radius:5px;font-weight:735}.venue.preprint{background:#eff2f5;color:#45586a}
+.paper h3{font-size:1.04rem;line-height:1.38;margin:5px 0 5px}.paper h3 a{color:#172f4a}
+.authors,.description{color:#536478;font-size:.81rem;line-height:1.53}.authors strong{color:#223c55}.authors sup{font-size:.69em}.description{margin-top:7px;color:#40566c}
+.paper-links{gap:12px;margin-top:7px}.paper-link{font-size:.78rem;font-weight:720;color:#285780;display:inline-block;padding-block:3px}
+.sidebar-sections{display:grid;gap:31px}.sidebar-sections h2{font-size:2.07rem;margin-bottom:14px}.news-list,.timeline,.talk-card{border:1px solid var(--line);background:#fff;border-radius:var(--round);padding:13px 15px}
+.news-list article+article{border-top:1px solid #e4eaf0}.news-list article{padding:8px 0}.news-list p,.timeline p,.talk-card p{font-size:.84rem;color:#445970}
+time{color:#4e6880;font-size:.7rem;font-weight:735}.timeline{list-style:none;margin:0}.timeline li{padding:9px 0 9px 12px;border-left:1px solid #cbd9e6;position:relative}.timeline li:before{content:"";position:absolute;left:-3.5px;top:17px;width:6px;height:6px;border-radius:50%;background:#557c9e}.timeline h3,.talk-card h3{font-size:.9rem;color:#1e3953;margin:3px 0}
+footer{border-top:1px solid var(--line);padding-block:24px;background:#edf2f7}.footer-inner{display:flex;gap:16px;align-items:center}.footer-inner div{margin-right:auto}.footer-inner strong,.footer-inner small{display:block}.footer-inner small,.footer-inner a{font-size:.79rem}
+@media(max-width:950px){.hero{gap:40px;grid-template-columns:minmax(0,1fr) 218px}.portrait-inner{height:228px}.content{gap:25px;grid-template-columns:minmax(0,1fr) 235px}.section-note{display:none}}
+@media(max-width:735px){.shell{width:calc(100% - 38px)}.hero{padding-block:42px;gap:24px;grid-template-columns:minmax(0,1fr) 140px}.portrait-inner{height:160px}figcaption{display:none}.content{grid-template-columns:minmax(0,1fr);padding-block:38px 48px}.sidebar-sections{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}.focus small{font-size:.71rem}.focus>div{gap:7px;padding-inline:10px}.focus b{font-size:.81rem}.paper-list{gap:10px}.section-note{display:block}}
+@media(max-width:495px){.topbar{min-height:59px;gap:10px}.brand{display:none}nav{gap:14px}nav a{font-size:.79rem}.hero{grid-template-columns:minmax(0,1fr) 94px;gap:12px;padding-block:27px 28px;align-items:start}.intro{display:contents}.intro>.eyebrow{grid-column:1/-1;font-size:.65rem;margin-bottom:2px}.hero h1{grid-column:1;grid-row:2;font-size:clamp(2.35rem,10vw,3.2rem);margin:0;align-self:end;line-height:.99}.hero-strap{grid-column:1;grid-row:3;font-size:1.33rem}.strap-break{display:initial}.portrait{grid-column:2;grid-row:2/4;padding:4px}.portrait-inner{height:107px}.bio,.hero-actions{grid-column:1/-1}.bio{margin:5px 0 4px;font-size:.90rem}.hero-actions{gap:7px}.primary,.secondary{font-size:.77rem;padding:8px 10px}.focus{grid-template-columns:1fr;padding-block:10px;gap:0}.focus>div{border-left:0;padding:6px 0;gap:11px}.focus b,.focus small{display:inline}.focus b{margin-right:5px}.focus small{font-size:.71rem}.section-note{font-size:.65rem;max-width:85px}.paper{grid-template-columns:minmax(0,1fr);padding:12px;gap:0}.cover{display:none}.paper h3{font-size:.95rem}.sidebar-sections{grid-template-columns:1fr}.footer-inner{flex-wrap:wrap}.footer-inner div{width:100%}.filters button{font-size:.72rem;padding:6px 9px}.filters output{font-size:.71rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.portrait figcaption{font-size:.67rem;letter-spacing:.04em}.cover span,.cover i{font-size:.67rem}.paper-link{font-size:.84rem}.eyebrow{font-size:.77rem}.paper-meta,time,.section-note{font-size:.75rem}
+@media(max-width:495px){.intro>.eyebrow{font-size:.68rem}.section-note{font-size:.7rem}}
+
+.paper.with-figure{grid-template-columns:clamp(145px,26%,220px) minmax(0,1fr);column-gap:17px}
+.paper-figure{align-self:start;min-width:0;max-width:100%;display:grid;grid-template-columns:minmax(0,1fr);gap:5px;margin:0}.paper-body{min-width:0;overflow-wrap:anywhere}
+.paper-figure>a{display:grid;grid-template-columns:minmax(0,1fr);place-items:center;width:100%;min-width:0;min-height:96px;padding:5px;border:1px solid #dbe3eb;border-radius:8px;background:#fff;cursor:zoom-in;transition:border-color .15s ease}
+.paper-figure>a:hover{border-color:#567ea1}
+.paper-figure img{max-width:100%;width:100%;height:auto;max-height:166px;object-fit:contain;display:block}
+.paper-figure figcaption{display:block;min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;text-align:center;color:#52667a;font-size:.75rem;line-height:1.4;letter-spacing:normal;font-weight:550}
+.paper-figure figcaption a{color:#285780;font-weight:650}
+.citation-note{grid-column:1/-1;border-top:1px solid #e1e8ef;padding-top:10px;margin-top:0;color:#425970;font-size:.82rem;line-height:1.5}
+.citation-note p{color:#203c57;font-weight:730;margin-bottom:4px}
+.citation-note ul{padding-left:17px;margin:0;display:grid;gap:3px}
+.citation-note a{font-weight:700;color:#285780;text-decoration:underline;text-underline-offset:.16em}
+@media(max-width:590px){.paper.with-figure{grid-template-columns:minmax(0,1fr);gap:11px}.paper.with-figure .paper-body{grid-row:1}.paper-figure{margin-top:1px}.paper-figure img{max-height:190px}.paper-figure>a{min-height:78px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+ <div class="shell topbar">
+  <a class="wordmark" href="#about" aria-label="Bingshuai Liu, About"><span class="monogram">BL.</span><span class="brand">Bingshuai Liu</span></a>
+  <nav aria-label="Main navigation"><a href="#about">About</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#talks">Talks</a></nav>
+ </div>
+</header>
+<main id="main">
+ <section class="shell hero" id="about" aria-labelledby="name">
+  <div class="intro">
+   <p class="eyebrow">Research in language &amp; multimodal models</p>
+   <h1 id="name">Bingshuai Liu</h1>
+   <p class="hero-strap">Efficient reasoning.<br class="strap-break"> Better models.</p>
+   <p class="bio">I am a PhD student at Xiamen University. My research spans <strong>efficient LLM reasoning and post-training</strong>, with earlier work in <strong>multimodal AI</strong>. I received my bachelor’s degree from Xiamen University’s School of Informatics, and <a href="https://cdmc.xmu.edu.cn/info/1010/1054.htm">Dr. Jinsong Su</a> advised my master’s research.</p>
+   <div class="hero-actions"><a class="primary" href="#research">Explore publications</a><a class="secondary" href="https://github.com/bingshuailiu">GitHub</a><a class="secondary" href="https://twitter.com/bsliu___">X</a></div>
+  </div>
+  <figure class="portrait"><div class="portrait-inner"><img src="{{ '/images/profile.png' | relative_url }}" width="480" height="640" alt="Portrait of Bingshuai Liu"></div><figcaption><span>XIAMEN UNIVERSITY</span><span>RESEARCH PROFILE</span></figcaption></figure>
+ </section>
+
+ <div class="focus-wrap">
+  <div class="shell focus" aria-label="Research themes">
+   <div><div><b>Efficient Reasoning</b><small>Speculative rollouts and distillation</small></div></div>
+   <div><div><b>LLM Post-training</b><small>Reinforcement learning and skill retrieval</small></div></div>
+   <div><div><b>Multimodal AI</b><small>Reasoning, generation and evaluation</small></div></div>
+  </div>
+ </div>
+
+ <div class="shell content">
+  <section id="research" aria-labelledby="research-title">
+   <div class="section-heading"><div><p class="eyebrow">Research</p><h2 id="research-title">Publications</h2></div><p class="section-note">Papers and preprints <span>·</span> <em>*</em> Equal contribution</p></div>
+   <div class="filters" role="group" aria-label="Filter publications" hidden>
+    <button data-filter="all" aria-pressed="true">All</button><button data-filter="llm" aria-pressed="false">LLM &amp; RL</button><button data-filter="agents" aria-pressed="false">Agents</button><button data-filter="multi" aria-pressed="false">Multimodal</button>
+    <output id="paper-count" aria-live="polite">9 papers</output>
+   </div>
+   <div id="papers" class="paper-list"><article class="paper with-figure" data-topic="llm">
+ <figure class="paper-figure"><a href="{{ '/images/paper-figures/distill.webp' | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-size SPEC-Distill figure (new tab)"><img src="{{ '/images/paper-figures/distill.webp' | relative_url }}" width="904" height="1084" loading="lazy" decoding="async" alt="The original diagram contrasts online teacher scoring in OPD with offline teacher-prefix reuse in SPEC-Distill."></a><figcaption>Figure 1 · Full-size image</figcaption></figure>
+ <div class="paper-body"><div class="paper-meta"><span class="venue">EMNLP 2026</span><span>RL &amp; Distillation</span></div>
+ <h3><a href="https://aclanthology.org/2026.emnlp-main.814/">SPEC-Distill: Towards Efficient Speculative Distillation for Reinforcement Learning with Verifiable Rewards</a></h3><p class="authors"><strong>Bingshuai Liu</strong><sup>*</sup>, Zijun Min<sup>*</sup>, Ante Wang<sup>*</sup>, Jiajun Cao, Haibo Zhang, Liang Yao, Shuman Liu, Anxiang Zeng, Jinsong Su.</p><p class="description">Offline teacher drafts seed student rollouts without online teacher scoring.</p>
+ <div class="paper-links"><a class="paper-link" href="https://aclanthology.org/2026.emnlp-main.814/">Paper</a><a class="paper-link" href="https://github.com/XMUDeepLIT/SPEC-Distill">Code</a></div></div></article>
+<article class="paper with-figure" data-topic="agents">
+ <figure class="paper-figure"><a href="{{ '/images/paper-figures/jit.webp' | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-size JitSkill figure (new tab)"><img src="{{ '/images/paper-figures/jit.webp' | relative_url }}" width="1417" height="645" loading="lazy" decoding="async" alt="The original JitSkill overview shows explicit and latent state tracking followed by just-in-time skill retrieval."></a><figcaption>Figure 3 · Full-size image</figcaption></figure>
+ <div class="paper-body"><div class="paper-meta"><span class="venue preprint">arXiv 2026</span><span>Agent Systems</span></div>
+ <h3><a href="https://arxiv.org/abs/2611.01701">Just-in-Time Skill Retrieval via Long-Horizon State Tracking</a></h3><p class="authors">Xin Lin, Ziheng Wang, Zerui Chen, Jiayao Ma, Zhimin Wei, <strong>Bingshuai Liu</strong>, Buchao Zhan, Qinggang Zhang, Jinsong Su.</p><p class="description">Retrieves skills when the evolving state of a long-horizon task calls for them.</p>
+ <div class="paper-links"><a class="paper-link" href="https://arxiv.org/abs/2611.01701">Paper</a></div></div></article>
+<article class="paper" data-topic="llm">
+ <div class="cover cover-llm" aria-hidden="true"><span>RL OPTIMIZATION</span><b>DHPO</b><i>2026</i></div>
+ <div class="paper-body"><div class="paper-meta"><span class="venue">Findings of ACL 2026</span><span>RL Optimization</span></div>
+ <h3><a href="https://aclanthology.org/2026.findings-acl.1883/">Orchestrating Tokens and Sequences: Dynamic Hybrid Policy Optimization for RLVR</a></h3><p class="authors">Zijun Min<sup>*</sup>, <strong>Bingshuai Liu</strong><sup>*</sup>, Ante Wang, Long Zhang, Anxiang Zeng, Haibo Zhang, Jinsong Su.</p><p class="description">Combines token- and sequence-level policy ratios in one RLVR objective.</p>
+ <div class="paper-links"><a class="paper-link" href="https://aclanthology.org/2026.findings-acl.1883/">Paper</a><a class="paper-link" href="https://arxiv.org/abs/2601.05607">arXiv</a></div></div></article>
+<article class="paper with-figure" data-topic="llm">
+ <figure class="paper-figure"><a href="{{ '/images/paper-figures/specrl.webp' | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-size SPEC-RL figure (new tab)"><img src="{{ '/images/paper-figures/specrl.webp' | relative_url }}" width="1417" height="534" loading="lazy" decoding="async" alt="The original diagram compares vanilla RLVR with SPEC-RL, which verifies a cached prefix then generates a new suffix."></a><figcaption>Figure 3 · Full-size image</figcaption></figure>
+ <div class="paper-body"><div class="paper-meta"><span class="venue preprint">arXiv 2025</span><span>Rollout Efficiency</span></div>
+ <h3><a href="https://arxiv.org/pdf/2509.23232v2">SPEC-RL: Accelerating On-Policy Reinforcement Learning via Speculative Rollouts</a></h3><p class="authors"><strong>Bingshuai Liu</strong><sup>*</sup>, Ante Wang<sup>*</sup>, Zijun Min<sup>*</sup>, Liang Yao, Haibo Zhang, Yang Liu, Xu Han, Peng Li, Anxiang Zeng, Jinsong Su.</p><p class="description">Reuses verified prefixes across training epochs to reduce fresh rollout generation.</p>
+ <div class="paper-links"><a class="paper-link" href="https://arxiv.org/pdf/2509.23232v2">Paper</a><a class="paper-link" href="https://github.com/ShopeeLLM/Spec-RL">Code</a><a class="paper-link" href="https://bingshuailiu.github.io/Spec-RL/">Project</a></div></div><aside class="citation-note" aria-label="Selected citations to SPEC-RL"><p>Selected citations</p><ul>
+ <li><a href="https://arxiv.org/html/2511.14617v3#S5">Seer</a> (Moonshot AI / Tsinghua): discusses reuse of trajectories from prior RL iterations.</li>
+ <li><a href="https://arxiv.org/html/2611.37561v1#A7.SS7">DMTP</a> (Alibaba Token Hub and collaborators): cites SPEC-RL in its discussion of RL rollout acceleration.</li>
+ <li><a href="https://arxiv.org/html/2606.18967v2#A5.SS4">EfficientRollout</a> (FuriosaAI / UC Berkeley): evaluates a reimplementation of SPEC-RL as a history-based drafting baseline.</li>
+ <li><a href="https://arxiv.org/abs/2609.25463">Rollout Efficiency survey</a> (Huawei and academic collaborators): discusses SPEC-RL as an example of trajectory-based drafting.</li>
+</ul></aside>
+</article>
+<article class="paper with-figure" data-topic="multi">
+ <figure class="paper-figure"><a href="{{ '/images/paper-figures/editeval.webp' | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-size EditEval figure (new tab)"><img src="{{ '/images/paper-figures/editeval.webp' | relative_url }}" width="2018" height="1154" loading="lazy" decoding="async" alt="EditEval diagram showing data collection, taxonomy, and human and model annotation."></a><figcaption>Benchmark overview · Full-size image · <a href="https://cdmc.xmu.edu.cn/info/1002/5024.htm">Source</a></figcaption></figure>
+ <div class="paper-body"><div class="paper-meta"><span class="venue">ACM MM 2025 Regular Paper</span><span>Video Evaluation</span></div>
+ <h3><a href="https://dl.acm.org/doi/10.1145/3746027.3755100">EditEval: Towards Comprehensive and Automatic Evaluation for Text-guided Video Editing</a></h3><p class="authors"><strong>Bingshuai Liu</strong><sup>*</sup>, Ante Wang<sup>*</sup>, Zijun Min<sup>*</sup>, Chenyang Lyu, Longyue Wang, Zhihao Wang, Xu Han, Peng Li, Jinsong Su.</p><p class="description">Evaluates text-guided video editing through automatic and human assessment.</p>
+ <div class="paper-links"><a class="paper-link" href="https://dl.acm.org/doi/10.1145/3746027.3755100">Paper</a></div></div></article>
+<article class="paper with-figure" data-topic="multi">
+ <figure class="paper-figure"><a href="{{ '/images/paper-figures/cultural.webp' | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-size Cultural Gap figure (new tab)"><img src="{{ '/images/paper-figures/cultural.webp' | relative_url }}" width="1417" height="505" loading="lazy" decoding="async" alt="The original filtering diagram scores alignment between the original and translated captions, generated image, and detected objects."></a><figcaption>Figure 5 · Full-size image</figcaption></figure>
+ <div class="paper-body"><div class="paper-meta"><span class="venue">ECAI 2024</span><span>Image Generation</span></div>
+ <h3><a href="https://ebooks.iospress.nl/doi/10.3233/FAIA240581">On the cultural gap in text-to-image generation</a></h3><p class="authors"><strong>Bingshuai Liu</strong><sup>*</sup>, Longyue Wang<sup>*</sup>, Chenyang Lyu, Yong Zhang, Jinsong Su, Shuming Shi, and Zhaopeng Tu.</p><p class="description">Studies cultural representation in text-to-image generation.</p>
+ <div class="paper-links"><a class="paper-link" href="https://ebooks.iospress.nl/doi/10.3233/FAIA240581">Paper</a></div></div></article>
+<article class="paper with-figure" data-topic="multi">
+ <figure class="paper-figure"><a href="{{ '/images/paper-figures/orma.webp' | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-size ORMA figure (new tab)"><img src="{{ '/images/paper-figures/orma.webp' | relative_url }}" width="1417" height="432" loading="lazy" decoding="async" alt="The original ORMA framework aligns molecular atoms, motifs and whole molecules with text at corresponding levels."></a><figcaption>Figure 2 · Full-size image</figcaption></figure>
+ <div class="paper-body"><div class="paper-meta"><span class="venue">BIBM 2024 Regular Paper</span><span>Text–Molecule Retrieval</span></div>
+ <h3><a href="https://ieeexplore.ieee.org/abstract/document/10822800">Exploring Optimal Transport-Based Multi-Grained Alignments for Text-Molecule Retrieval</a></h3><p class="authors">Zijun Min<sup>*</sup>, <strong>Bingshuai Liu</strong><sup>*</sup>, Liang Zhang, Jia Song, Jinsong Su, Song He, and Xiaochen Bo.</p><p class="description">Explores multi-grained alignment for retrieving molecules from text.</p>
+ <div class="paper-links"><a class="paper-link" href="https://ieeexplore.ieee.org/abstract/document/10822800">Paper</a></div></div></article>
+<article class="paper with-figure" data-topic="multi">
+ <figure class="paper-figure"><a href="{{ '/images/paper-figures/racot.webp' | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-size RA-CoT figure (new tab)"><img src="{{ '/images/paper-figures/racot.webp' | relative_url }}" width="1376" height="852" loading="lazy" decoding="async" alt="The original method diagram shows cross-modal retrieval, demonstration construction, and language-model reasoning."></a><figcaption>Figure 3 · Full-size image</figcaption></figure>
+ <div class="paper-body"><div class="paper-meta"><span class="venue">IJCNN 2025</span><span>Multimodal Reasoning</span></div>
+ <h3><a href="https://arxiv.org/abs/2312.01714">Retrieval-augmented Multi-modal Chain-of-Thoughts Reasoning for Large Language Models</a></h3><p class="authors"><strong>Bingshuai Liu</strong><sup>*</sup>, Chenyang Lyu<sup>*</sup>, Zijun Min, Zhanyu Wang, Jinsong Su, and Longyue Wang.</p><p class="description">Uses retrieval to support multimodal chain-of-thought reasoning.</p>
+ <div class="paper-links"><a class="paper-link" href="https://arxiv.org/abs/2312.01714">Paper</a></div></div></article>
+<article class="paper with-figure" data-topic="multi">
+ <figure class="paper-figure"><a href="{{ '/images/paper-figures/macaw.webp' | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-size Macaw-LLM figure (new tab)"><img src="{{ '/images/paper-figures/macaw.webp' | relative_url }}" width="1376" height="856" loading="lazy" decoding="async" alt="The original Macaw-LLM architecture aligns image, audio, and video encoders with a language model."></a><figcaption>Figure 1 · Full-size image</figcaption></figure>
+ <div class="paper-body"><div class="paper-meta"><span class="venue preprint">arXiv 2023</span><span>Multimodal Models</span></div>
+ <h3><a href="https://arxiv.org/abs/2306.09093">Macaw-LLM: Multi-Modal Language Modeling with Image, Audio, Video, and Text Integration</a></h3><p class="authors">Lyu, Chenyang, Minghao Wu, Longyue Wang, Xinting Huang, <strong>Bingshuai Liu</strong>, Zefeng Du, Shuming Shi, and Zhaopeng Tu.</p><p class="description">Integrates image, audio, video, and text in a multimodal language model.</p>
+ <div class="paper-links"><a class="paper-link" href="https://arxiv.org/abs/2306.09093">Paper</a></div></div></article></div>
+  </section>
+  <div class="sidebar-sections">
+   <section id="news" aria-labelledby="news-title">
+    <p class="eyebrow">Updates</p><h2 id="news-title">News</h2>
+    <div class="news-list">
+      <article><time datetime="2026-11">Nov 2026</time><p>JitSkill is available as a <a href="https://arxiv.org/abs/2611.01701">preprint</a>.</p></article>
+      <article><time datetime="2026-10">Oct 2026</time><p>SPEC-Distill appeared at <a href="https://aclanthology.org/2026.emnlp-main.814/">EMNLP 2026</a>.</p></article>
+      <article><time datetime="2026-01">Jan 2026</time><p>DHPO <a href="https://arxiv.org/pdf/2601.05607v1">preprint released</a>; now in <a href="https://aclanthology.org/2026.findings-acl.1883/">Findings of ACL 2026</a>.</p></article>
+      <article><time datetime="2025-09">Sep 2025</time><p><a href="https://bingshuailiu.github.io/Spec-RL/">SPEC-RL released</a>, reporting 2–3× rollout acceleration in its RLVR experiments.</p></article>
+    </div>
+   </section>
+   <section id="experience" aria-labelledby="experience-title">
+    <p class="eyebrow">Internships</p><h2 id="experience-title">Experience</h2>
+    <ol class="timeline">
+     <li><time datetime="2025-06">Jun 2025</time><h3>Shopee LLM Team</h3><p>Shanghai · Mentor: Haibo Zhang</p></li>
+     <li><time datetime="2024-07">Jul 2024 – Apr 2025</time><h3>Li Auto</h3><p>Beijing · Mentor: Hao Xu</p></li>
+     <li><time datetime="2022-08">Aug 2022 – Jul 2023</time><h3>Tencent AI Lab</h3><p>Shenzhen · Mentors: Longyue Wang and Zhaopeng Tu</p></li>
+    </ol>
+   </section>
+   <section id="talks" aria-labelledby="talks-title">
+    <p class="eyebrow">Invited talks</p><h2 id="talks-title">Talks</h2>
+    <div class="talk-card"><time datetime="2025-10">Oct 2025 · StepFun</time><h3>SPEC-RL: Accelerating On-Policy Reinforcement Learning via Speculative Rollouts</h3><a class="paper-link" href="https://bingshuailiu.github.io/assets/SPEC-RL-step-fun.pdf">Slides</a></div>
+   </section>
+  </div>
+ </div>
+</main>
+<footer><div class="shell footer-inner"><div><strong>Bingshuai Liu</strong><small>Academic homepage</small></div><a href="https://w-r-s.github.io/">Layout inspiration</a><a href="#about">Back to top</a></div></footer>
+<script>
+(function(){
+ var bar=document.querySelector('.filters'), buttons=Array.from(bar.querySelectorAll('button')), cards=Array.from(document.querySelectorAll('.paper'));
+ bar.hidden=false;
+ buttons.forEach(function(button){
+  button.addEventListener('click',function(){
+   var key=button.dataset.filter,n=0;
+   buttons.forEach(function(b){b.setAttribute('aria-pressed',String(b===button));});
+   cards.forEach(function(card){var visible=key==='all'||card.dataset.topic===key;card.hidden=!visible;if(visible)n++;});
+   document.getElementById('paper-count').textContent=n+' '+(n===1?'paper':'papers');
+  });
+ });
+})();
+</script>
+</body>
+</html>
