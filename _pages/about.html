@@ -100,7 +100,7 @@ footer{border-top:1px solid var(--line);padding-block:24px;background:#edf2f7}.f
    <p class="eyebrow">Research in language &amp; multimodal models</p>
    <h1 id="name">Bingshuai Liu</h1>
    <p class="hero-strap">Efficient reasoning.<br class="strap-break"> Better models.</p>
-   <p class="bio">I am a PhD student at Xiamen University. My research spans <strong>efficient LLM reasoning and post-training</strong>, with earlier work in <strong>multimodal AI</strong>. I received my bachelor’s degree from Xiamen University’s School of Informatics, and <a href="https://cdmc.xmu.edu.cn/info/1010/1054.htm">Dr. Jinsong Su</a> advised my master’s research.</p>
+   <p class="bio">I am a PhD student at Xiamen University. My research spans <strong>efficient LLM reasoning and post-training</strong>, as well as <strong>joint reinforcement learning for unified multimodal models</strong>. I received my bachelor’s degree from Xiamen University’s School of Informatics, and <a href="https://cdmc.xmu.edu.cn/info/1010/1054.htm">Dr. Jinsong Su</a> advised my master’s research.</p>
    <div class="hero-actions"><a class="primary" href="#research">Explore publications</a><a class="secondary" href="https://github.com/bingshuailiu">GitHub</a><a class="secondary" href="https://twitter.com/bsliu___">X</a></div>
   </div>
   <figure class="portrait"><div class="portrait-inner"><img src="{{ '/images/profile.png' | relative_url }}" width="480" height="640" alt="Portrait of Bingshuai Liu"></div><figcaption><span>XIAMEN UNIVERSITY</span><span>RESEARCH PROFILE</span></figcaption></figure>
@@ -119,7 +119,7 @@ footer{border-top:1px solid var(--line);padding-block:24px;background:#edf2f7}.f
    <div class="section-heading"><div><p class="eyebrow">Research</p><h2 id="research-title">Publications</h2></div><p class="section-note">Papers and preprints <span>·</span> <em>*</em> Equal contribution</p></div>
    <div class="filters" role="group" aria-label="Filter publications" hidden>
     <button data-filter="all" aria-pressed="true">All</button><button data-filter="llm" aria-pressed="false">LLM &amp; RL</button><button data-filter="multi" aria-pressed="false">Multimodal</button>
-    <output id="paper-count" aria-live="polite">9 papers</output>
+    <output id="paper-count" aria-live="polite">10 papers</output>
    </div>
    <div id="papers" class="paper-list"><article class="paper with-figure" data-topic="llm">
  <figure class="paper-figure"><a href="{{ '/images/paper-figures/specrl.webp' | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-size SPEC-RL figure (new tab)"><img src="{{ '/images/paper-figures/specrl.webp' | relative_url }}" width="1417" height="534" loading="lazy" decoding="async" alt="The original diagram compares vanilla RLVR with SPEC-RL, which verifies a cached prefix then generates a new suffix."></a><figcaption>Figure 3 · Full-size image</figcaption></figure>
@@ -131,6 +131,15 @@ footer{border-top:1px solid var(--line);padding-block:24px;background:#edf2f7}.f
  <li><a href="https://arxiv.org/html/2606.18967v2#A5.SS4">EfficientRollout</a> (FuriosaAI / UC Berkeley): evaluates a reimplementation of SPEC-RL as a history-based drafting baseline.</li>
  <li><a href="https://arxiv.org/abs/2609.25463">Rollout Efficiency survey</a> (Huawei and academic collaborators): discusses SPEC-RL as an example of trajectory-based drafting.</li>
 </ul></aside>
+</article>
+<article class="paper" data-topic="multi" id="vsrl">
+ <div class="cover cover-llm" aria-hidden="true"><span>MULTIMODAL POST-TRAINING</span><b>VSRL</b><i>2027</i></div>
+ <div class="paper-body"><div class="paper-meta"><span class="venue">ICLR 2027</span><span>Joint Multimodal RL</span></div>
+ <h3><a href="https://openreview.net/forum?id=P7JCS0QuoN">Beyond Verbal Reasoning: Visual Structure Reasoning Language for Image Generation in Unified Multimodal Models</a></h3>
+ <p class="authors"><strong>Bingshuai Liu</strong> · Co-first author</p>
+ <p class="description">Introduces Visual Structure Reasoning Language (VSRL) for image generation and StruFlow-GRPO, which uses structure and image rewards to jointly optimize reasoning and generation.</p>
+ <p class="description"><strong>My contribution:</strong> RL infrastructure and model training for joint reinforcement learning in unified multimodal models (UMMs).</p>
+ <div class="paper-links"><a class="paper-link" href="https://openreview.net/forum?id=P7JCS0QuoN">OpenReview</a></div></div>
 </article>
 <article class="paper with-figure" data-topic="llm">
  <figure class="paper-figure"><a href="{{ '/images/paper-figures/distill.webp' | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-size SPEC-Distill figure (new tab)"><img src="{{ '/images/paper-figures/distill.webp' | relative_url }}" width="904" height="1084" loading="lazy" decoding="async" alt="The original diagram contrasts online teacher scoring in OPD with offline teacher-prefix reuse in SPEC-Distill."></a><figcaption>Figure 1 · Full-size image</figcaption></figure>
@@ -177,6 +186,7 @@ footer{border-top:1px solid var(--line);padding-block:24px;background:#edf2f7}.f
    <section id="news" aria-labelledby="news-title">
     <p class="eyebrow">Updates</p><h2 id="news-title">News</h2>
     <div class="news-list">
+      <article><time datetime="2026-12">Dec 2026</time><p><a href="#vsrl">VSRL</a>, on structured reasoning for image generation, was accepted to ICLR 2027.</p></article>
       <article><time datetime="2026-11">Nov 2026</time><p>JitSkill is available as a <a href="https://arxiv.org/abs/2611.01701">preprint</a>.</p></article>
       <article><time datetime="2026-10">Oct 2026</time><p>SPEC-Distill appeared at <a href="https://aclanthology.org/2026.emnlp-main.814/">EMNLP 2026</a>.</p></article>
       <article><time datetime="2026-01">Jan 2026</time><p>DHPO <a href="https://arxiv.org/pdf/2601.05607v1">preprint released</a>; now in <a href="https://aclanthology.org/2026.findings-acl.1883/">Findings of ACL 2026</a>.</p></article>
